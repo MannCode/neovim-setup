@@ -1,0 +1,37 @@
+==== Global ====
+
+<space>w -> Run file in terminal
+
+
+==== Plugins ====
+
+<space>f -> Ranger
+<space>t -> Telescope find_file
+<space>pv -> Ex
+<space>e -> Harpoon
+<space>u -> undo tree
+<space>g -> github actions
+<space>n -> neo-tree file system
+
+==== Open files ====
+
+<space>oh -> open keymap help
+<space>oi -> open init config
+<space>op -> open plugins
+<space>ol -> open lsp config
+
+==== LSP ====
+
+gd	  -> Go to definition
+K	  -> hover (documentation)
+gi	  -> show implementation
+<space>rn -> rename symbol
+<space>ca -> code action
+
+==== Harpoon ====
+
+<space>a  -> add file to harpoon
+<ctrl>h   -> file 1
+<ctrl>t   -> file 2
+<ctrl>n   -> file 3
+<ctrl>s   -> file 4

@@ -4,7 +4,7 @@ ts.setup {
 	install_dir = vim.fn.stdpath('data') .. '/site'
 }
 
-ts.install { 'rust', 'c', 'python', 'vim', 'lua' }
+ts.install { 'rust', 'c', 'cpp', 'python', 'vim', 'lua' }
 
 -- 3. Enable Highlighting (The New Way)
 -- This enables treesitter highlighting for ALL files automatically
