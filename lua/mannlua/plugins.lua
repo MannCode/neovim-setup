@@ -4,7 +4,6 @@ vim.call('plug#begin')
 
     -- Standard plugins
     Plug 'preservim/nerdtree'
-    Plug 'francoiscabrol/ranger.vim'
     Plug 'liuchengxu/vim-which-key'
     Plug 'nvim-telescope/telescope.nvim'
     Plug 'nvim-lua/plenary.nvim'
@@ -17,6 +16,12 @@ vim.call('plug#begin')
     Plug 'nvim-lualine/lualine.nvim'
     Plug 'ahmedkhalf/project.nvim'
     Plug 'lukas-reineke/indent-blankline.nvim'
+    Plug 'folke/snacks.nvim'
+    Plug 'tpope/vim-obsession'
+
+    Plug 'anuvyklack/windows.nvim'
+    Plug 'anuvyklack/middleclass'
+    Plug 'anuvyklack/Animation.nvim'
 
     -- AI
     Plug 'github/copilot.vim'

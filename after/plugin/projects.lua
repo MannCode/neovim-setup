@@ -42,4 +42,4 @@ require("project_nvim").setup {
 require('telescope').load_extension('projects')
 
 
-vim.keymap.set("n", "<leader>p", function() require'telescope'.extensions.projects.projects{} end)
+vim.keymap.set("n", "<leader>tp", function() require'telescope'.extensions.projects.projects{} end)

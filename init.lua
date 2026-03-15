@@ -1,5 +1,6 @@
 require("mannlua")
 
+
 vim.wo.number = true
 vim.wo.relativenumber = true
 
@@ -10,7 +11,7 @@ vim.opt.expandtab = true
 
 vim.opt.smartindent = true
 
-vim.opt.wrap = false
+vim.opt.wrap = true
 
 vim.opt.undodir = os.getenv("HOME") .. "/.vim/undodir"
 vim.opt.undofile = true
@@ -23,5 +24,17 @@ vim.opt.isfname:append("@-@")
 
 vim.opt.updatetime = 50
 
-vim.opt.colorcolumn = "80"
+--vim.opt.colorcolumn = "150"
 
+vim.filetype.add({
+  extension = {
+    v = "v",
+  },
+})
+
+vim.api.nvim_create_autocmd("InsertLeave", {
+  pattern = "*",
+  command = "silent! write",
+})
+
+vim.g.neovide_scrollbar_enabled = false

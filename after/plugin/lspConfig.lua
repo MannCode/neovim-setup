@@ -1,7 +1,7 @@
 local function setup_lsp()
 	local mason_status, mason = pcall(require, "mason")
 	local m_lsp_status, m_lspconfig = pcall(require, "mason-lspconfig")
-	local lspconfig_status, lspconfig = pcall(require, "lspconfig")
+	local lspconfig_status = pcall(require, "lspconfig")
 
 	if not (mason_status and m_lsp_status and lspconfig_status) then
 		print("LSP Plugins not found. Run :PlugInstall, then restart Neovim.")
@@ -20,7 +20,7 @@ local function setup_lsp()
 
 	-- Initialize Mason-LSPConfig
 	m_lspconfig.setup({
-		ensure_installed = { "lua_ls", "pyright", "pylsp", "clangd" } -- Start with just one to test
+		ensure_installed = { "lua_ls", "pyright", "pylsp", "clangd", "asm_lsp", "v_analyzer" } -- Start with just one to test
 	})
 
 	-- Attach servers automatically
@@ -36,11 +36,22 @@ local function setup_lsp()
 	vim.lsp.config('clangd', {})
 	vim.lsp.enable('clangd')
 
+	vim.lsp.config('asm_lsp', {})
+	vim.lsp.enable('asm_lsp')
+
+    vim.lsp.config('v_analyzer', {
+        cmd = { "v-analyzer" },
+        filetypes = { "v" },
+        root_markers = { "v.mod", ".git" },
+    })
+    vim.lsp.enable('v_analyzer')
+
+
 	local cmp = require'cmp'
 
     cmp.setup({
         mapping = cmp.mapping.preset.insert({
-            ['<C-Space>'] = cmp.mapping(function(fallback)
+            ['<C-Space>'] = cmp.mapping(function()
                 if cmp.visible() then
                     cmp.abort()      -- hide menu
                 else
