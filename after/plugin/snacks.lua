@@ -55,6 +55,7 @@ Snacks.setup({
                         cmd = [[echo -e "\u001b[35m󱉭  Current Project: \u001b[0m\u001b[1m\u001b[36m$(basename $(git rev-parse --show-toplevel 2>/dev/null || pwd))\u001b[0m"]],
                         height = 1,
                         padding = { 1, 0 }, -- Adds a little space above the text
+                        cache = false,
                     },
                     function()
                         local in_git = Snacks.git.get_root() ~= nil
@@ -220,3 +221,4 @@ vim.keymap.set("n", "<leader>r", function()
     end, 100)
 
 end, { desc = "Run current file" })
+

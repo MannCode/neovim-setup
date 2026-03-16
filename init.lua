@@ -37,4 +37,8 @@ vim.api.nvim_create_autocmd("InsertLeave", {
   command = "silent! write",
 })
 
-vim.g.neovide_scrollbar_enabled = false
+vim.api.nvim_create_autocmd("VimEnter", {
+  callback = function()
+    vim.cmd("cd " .. vim.fn.getcwd())
+  end,
+})
