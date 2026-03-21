@@ -4,7 +4,7 @@ A clean, modular, and modern **Neovim configuration** built with **Lua** and pow
 
 Designed for speed, productivity, and a smooth developer experience—with LSP, Treesitter, AI tools, and a custom startup dashboard.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](images/Dashboard.png)
 ---
 
 ##  Features
