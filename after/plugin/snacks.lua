@@ -15,7 +15,7 @@ Snacks.setup({
                     pane = 1,
                     {
                         section = "terminal",
-                        cmd = "figlet -f ~/.config/ansi/ansi_shadow.flf 'MANNCODE' | lolcat -F 0.3 -t -p 100 -f",
+                        cmd = "figlet -f ~/.config/ansi/ansi_shadow.flf 'PANICROOM' | lolcat -F 0.3 -t -p 100 -f",
                         height = 6,
                         padding = 1,
                         random = 10,
@@ -132,6 +132,15 @@ Snacks.setup({
     },
 })
 
+require("snacks").setup({
+  terminal = {
+    -- Ensure the terminal starts in insert (terminal) mode when opened
+    start_insert = true,
+    -- Automatically enter insert mode when switching to the terminal window
+    auto_insert = true,
+  },
+})
+
 -- =====================
 -- Keymaps
 -- =====================
@@ -193,6 +202,7 @@ vim.keymap.set("n", "<leader>r", function()
     local runners = {
         c = "gcc % -o %:r && ./%:r",
         cpp = "g++ % -o %:r && ./%:r",
+        rs = "rustc % && ./%:r",
         py = "python3 %",
         js = "node %",
         sh = "bash %",

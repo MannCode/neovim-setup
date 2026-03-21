@@ -20,7 +20,7 @@ local function setup_lsp()
 
 	-- Initialize Mason-LSPConfig
 	m_lspconfig.setup({
-		ensure_installed = { "lua_ls", "pyright", "pylsp", "clangd", "asm_lsp", "v_analyzer" } -- Start with just one to test
+		ensure_installed = { "lua_ls", "pyright", "pylsp", "clangd", "asm_lsp", "v_analyzer", "rust_analyzer" } -- Start with just one to test
 	})
 
 	-- Attach servers automatically
@@ -38,6 +38,9 @@ local function setup_lsp()
 
 	vim.lsp.config('asm_lsp', {})
 	vim.lsp.enable('asm_lsp')
+
+	vim.lsp.config('rust_analyzer', {})
+	vim.lsp.enable('rust_analyzer')
 
     vim.lsp.config('v_analyzer', {
         cmd = { "v-analyzer" },
