@@ -4,6 +4,7 @@ A clean, modular, and modern **Neovim configuration** built with **Lua** and pow
 
 Designed for speed, productivity, and a smooth developer experience—with LSP, Treesitter, AI tools, and a custom startup dashboard.
 
+![Dashboard](./images/dashboard.png)
 ---
 
 ##  Features
@@ -40,11 +41,6 @@ Features visible in the dashboard:
 - Open issues tracker
 
 This dashboard is designed to act as a complete developer hub right when Neovim starts.
-
-Preview:
-
-[Dashboard Screenshot]
-./assets/dashboard.png
 
 -----------------------------------------------------------
 
